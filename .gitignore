@@ -1,5 +1,6 @@
 temp_answer
 *.o
+*.exe
 /cpu
 /cpu_answer
 __pycache__/
